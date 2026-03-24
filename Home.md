@@ -1,6 +1,11 @@
 # SYS-265 Final Group Project Wiki
 Main documentation point for the SYS-265 project.
 
+### Current VMS:
+- dhcp1
+- dhcp2
+- ...
+
 # Milestone One
 Blurb about Milestone One
 [[Milestone One]]
