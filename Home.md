@@ -11,18 +11,32 @@ LAN IP: 10.0.5.2/24
 
 LAN UPSTREAM GATEWAY: 10.0.5.2/24
 
+//////////////////////////////////////////////////
+
 FW01:
-WS01:
-WS02:
+
+WS01: 10.0.5.100/24
+
+WS02: 10.0.5.101/24
+
 MGMT01:
+
 MGMT02:
+
 DC01:
+
 DC02:
+
 DFS01:
+
 DFS02:
+
 DHCP01:
+
 DHCP02:
+
 DOCKER01:
+
 UTIL:
 
 ### Current VMS:
