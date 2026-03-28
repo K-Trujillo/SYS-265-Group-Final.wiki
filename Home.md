@@ -1,6 +1,30 @@
 # SYS-265 Final Group Project Wiki
 Main documentation point for the SYS-265 project.
 
+# Technical Information
+### IP Addresses:
+WAN IP: 10.0.17.150/24
+
+WAN UPSTREAM GATEWAY: 10.0.17.2/24
+
+LAN IP: 10.0.5.2/24
+
+LAN UPSTREAM GATEWAY: 10.0.5.2/24
+
+FW01:
+WS01:
+WS02:
+MGMT01:
+MGMT02:
+DC01:
+DC02:
+DFS01:
+DFS02:
+DHCP01:
+DHCP02:
+DOCKER01:
+UTIL:
+
 ### Current VMS:
 - [[FW01]]
 - [[DC01]]
