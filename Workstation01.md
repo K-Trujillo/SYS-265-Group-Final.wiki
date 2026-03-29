@@ -12,13 +12,11 @@ Go to **Users** and then right click **New User...**
 
 Setup New User
 
-**Username**: divide-usr
+**Username**: divide-adm
 
 **Fullname**: Divide
 
 **Password**: Divide
-
-<img width="377" height="385" alt="image" src="https://github.com/user-attachments/assets/db08cce9-b246-424d-a9bb-633b0d9391ae" />
 
 Click **Create**
 
