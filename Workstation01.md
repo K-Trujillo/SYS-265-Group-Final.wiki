@@ -38,11 +38,17 @@ Click **Apply**
 
 Sign out and sign back in with the new administrative user: **divide-adm**
 
-<img width="447" height="381" alt="image" src="https://github.com/user-attachments/assets/d69f2db3-8268-401c-a81a-930c53086056" />
+<img width="428" height="343" alt="image" src="https://github.com/user-attachments/assets/dbfbdc58-f0c4-4bf7-a737-89f5a76729de" />
 
 **(If prompted to change the password use the password you wanted during the setup)**
 
 Now, do the same setup again, but with a **Non-Administrative User**
+
+<img width="177" height="22" alt="image" src="https://github.com/user-attachments/assets/30b8c255-1c64-4015-ba1f-7594dd4f2c43" />
+
+User Groups
+
+<img width="672" height="467" alt="image" src="https://github.com/user-attachments/assets/f2e54813-00e7-4897-b784-8bad3f2c0b1f" />
 
 ## Hostname Setup
 
