@@ -10,3 +10,11 @@
 6. You will be prompted to restart the computer, do so
 
 Afterwards, the Windows machine will be joined to the domain.
+
+**Images**
+
+1. Workstation 1
+<img width="633" height="501" alt="w01-ad" src="https://github.com/user-attachments/assets/13722ce8-9414-4741-85aa-e57b3c73389a" />
+
+2. Workstation 2
+<img width="633" height="498" alt="w02-ad" src="https://github.com/user-attachments/assets/db89235b-fdc7-4c66-a222-a69349e6bc4c" />
