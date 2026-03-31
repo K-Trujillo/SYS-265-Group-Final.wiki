@@ -64,21 +64,84 @@ Go to **Server Manager**
 
 <img width="783" height="563" alt="image" src="https://github.com/user-attachments/assets/69d98071-a57e-4d7e-b1f6-07798b4b8a66" />
 
-Go Back to **Server Manager**
+Go to Settings
 
-* Click Manage 
+Scroll to About
 
-* Click Add Server
+<img width="798" height="632" alt="image" src="https://github.com/user-attachments/assets/60db238a-0d59-4989-b2ca-45f222aaac6e" />
 
-<img width="236" height="147" alt="image" src="https://github.com/user-attachments/assets/5fcb1817-664b-451d-81b1-e6c9e9ab405c" />
+Click Advanced System Settings
 
-Click DNS Tab
+<img width="179" height="34" alt="image" src="https://github.com/user-attachments/assets/74c2d813-3505-451d-8711-7cd9a1d59e9a" />
 
-Seacrh dc01-(yourname)
+Go to here 
 
-Select your AD Server
+<img width="403" height="467" alt="image" src="https://github.com/user-attachments/assets/2d70345b-2cdb-4806-a1f5-62a40a07ddf4" />
 
-<img width="685" height="315" alt="image" src="https://github.com/user-attachments/assets/b4a60193-6a19-48e8-8d86-5b869138733c" />
+Join the Domain
+
+<img width="403" height="467" alt="image" src="https://github.com/user-attachments/assets/76c06048-a53c-4c8b-b7cb-ec0c77685cab" />
+
+Go back to **Server Manager**
+
+Run as Administrator
+
+Go to **Manage**
+
+Look up **dc01-(yourname)**
+
+Select it
+
+Put it into Selected Computers
+
+<img width="1282" height="799" alt="image" src="https://github.com/user-attachments/assets/27849923-61fd-4bfd-a9a9-8137a97ae817" />
+
+* Click OK
+
+Go to **All Servers**
+
+<img width="1281" height="459" alt="image" src="https://github.com/user-attachments/assets/01bd6764-06ad-497f-9b8c-af328fe9f179" />
+
+Go to Active Directory Users and Computers
+
+<img width="753" height="529" alt="image" src="https://github.com/user-attachments/assets/f2bd7421-cb42-4555-97a6-afae63ae87a0" />
+
+Go back to DNS Manager in The DC01-Divide
+
+Go to Reverse Lookup Zones
+
+Select **New Zone**
+
+Put this into the **Network ID**
+
+<img width="893" height="525" alt="image" src="https://github.com/user-attachments/assets/80e32ca6-f510-4a4d-bc8f-eddfb9f0c847" />
+
+Go to **Forward Lookup Zones** in the **divide.local folder**
+
+<img width="752" height="524" alt="image" src="https://github.com/user-attachments/assets/aa7db2ad-1784-46cf-a3cc-946389ff199f" />
+
+Go to **Reverse Lookup Zones**
+
+<img width="760" height="302" alt="image" src="https://github.com/user-attachments/assets/f9b68f24-0721-466b-8b7d-c2790b917b35" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
