@@ -24,7 +24,7 @@ Assign The IPs
 
 ## User Setup
 
-Go to lusrmgr.msc
+Go to **lusrmgr.msc**
 
 <img width="275" height="54" alt="image" src="https://github.com/user-attachments/assets/4ee838f6-6c63-4726-9d17-670e8146c34d" />
 
@@ -43,6 +43,12 @@ Create a Non-admin user and an Admin user
 Add the ****Administrative user**** to the ****Administrators Group****
 
 <img width="696" height="530" alt="image" src="https://github.com/user-attachments/assets/831e1637-3cf9-4354-a9d8-e792e26ee2cb" />
+
+Verify that the **Users** are also in the **Users Group**
+
+<img width="667" height="502" alt="image" src="https://github.com/user-attachments/assets/eb15b751-8689-45a7-8141-b4f7f605c0fa" />
+
+
 
 
 
