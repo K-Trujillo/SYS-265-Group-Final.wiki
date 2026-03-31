@@ -4,6 +4,9 @@
 ## GUI:
 1. Enter in the IP address of the firewall which has PfSense installed on it (10.0.5.2 in our case)
 2. Go through the installation wizard, follow the screenshots below.
+3. If after setting up everything and you still can't connect to the internet, type in these commands into CMD as an administrator:
+   - `netsh interface ip set dns name="Ethernet" static 8.8.8.8`
+   - `netsh interface ip add dns name="Ethernet" 1.1.1.1 index=2`
 ---
 
 1. General Information
