@@ -1,6 +1,8 @@
-# Management01 Setup
+# Milestone 1
 
-## Network Setup
+## Management01 Setup
+
+### Network Setup
 
 Go to the Network and Sharing Center Application
 
@@ -12,7 +14,7 @@ Go to the Network and Sharing Center Application
 
 <img width="362" height="450" alt="image" src="https://github.com/user-attachments/assets/708063b4-ae10-43b6-a47a-f132d91f402f" />
 
-Go to Ipv4 
+Go to IPv4 
 
 * Click Properties
 
@@ -22,7 +24,7 @@ Assign The IPs
 
 <img width="401" height="452" alt="image" src="https://github.com/user-attachments/assets/80075ac9-18c1-4783-a254-7fecbe7e4ac4" />
 
-## User Setup
+### User Setup
 
 Go to **lusrmgr.msc**
 
@@ -47,6 +49,49 @@ Add the ****Administrative user**** to the ****Administrators Group****
 Verify that the **Users** are also in the **Users Group**
 
 <img width="667" height="502" alt="image" src="https://github.com/user-attachments/assets/eb15b751-8689-45a7-8141-b4f7f605c0fa" />
+
+### AD Setup With Server Manager 
+
+Go to **Server Manager**
+
+* Click Manage
+
+* Click Add Roles And Features
+
+<img width="1280" height="757" alt="image" src="https://github.com/user-attachments/assets/038cc60d-d3c1-43b3-86d3-d0499341c463" />
+
+* Click Install
+
+<img width="783" height="563" alt="image" src="https://github.com/user-attachments/assets/69d98071-a57e-4d7e-b1f6-07798b4b8a66" />
+
+Go Back to **Server Manager**
+
+* Click Manage 
+
+* Click Add Server
+
+<img width="236" height="147" alt="image" src="https://github.com/user-attachments/assets/5fcb1817-664b-451d-81b1-e6c9e9ab405c" />
+
+Click DNS Tab
+
+Seacrh dc01-(yourname)
+
+Select your AD Server
+
+<img width="685" height="315" alt="image" src="https://github.com/user-attachments/assets/b4a60193-6a19-48e8-8d86-5b869138733c" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
