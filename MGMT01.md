@@ -24,5 +24,43 @@ Assign The IPs
 
 ## User Setup
 
+Go to lusrmgr.msc
+
+<img width="275" height="54" alt="image" src="https://github.com/user-attachments/assets/4ee838f6-6c63-4726-9d17-670e8146c34d" />
+
+Go to Users
+
+* Right-click and click ****New User****
+
+<img width="706" height="402" alt="image" src="https://github.com/user-attachments/assets/b4428fd8-bef2-4c5d-a73d-ead396433141" />
+
+Create a Non-admin user and an Admin user
+
+<img width="199" height="40" alt="image" src="https://github.com/user-attachments/assets/b2dff1e8-1227-4e03-8b62-5c7ff74f9ac0" />
+
+****Make sure the password never expires, and don't change the password upon login****
+
+Add the ****Administrative user**** to the ****Administrators Group****
+
+<img width="696" height="530" alt="image" src="https://github.com/user-attachments/assets/831e1637-3cf9-4354-a9d8-e792e26ee2cb" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
