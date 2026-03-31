@@ -42,6 +42,9 @@ UTIL:
 ### PfSense:
 - [[How To Configure PfSense GUI]]
 
+### Domain Joining
+- [[Joining Windows To Domain]]
+
 ### Current VMS:
 - [[FW01]]
 - [[DC01]]
