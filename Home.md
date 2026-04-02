@@ -64,7 +64,7 @@ UTIL:
 - [[DHCP01]]
 
 # Milestone One
-Blurb about Milestone One
+House keeping for the Divide network. Setting up firewall, workstations, ADDS, and the management machines. Connectivity between machines and WAN works, ADDS is redundant and the network is documented & diagramed.
 
 [[Milestone One]]
 
