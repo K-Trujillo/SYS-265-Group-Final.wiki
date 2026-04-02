@@ -84,6 +84,8 @@ Created using [Plantuml](https://plantuml.com/) & [nwdiag formatting](https://pl
 ### Milestone 1
 <img width="561" height="269" alt="milestone1_netdiag" src="https://github.com/user-attachments/assets/8439d134-5d6f-4346-8dd3-061ddca60d97" />
 
+<img width="313" height="306" alt="milestone1_netdiag_code" src="https://github.com/user-attachments/assets/3a2b4ed4-d88e-4f80-8e0f-9b980ad98b90" />
+
 ### Milestone 2
 
 ### Milestone 3
