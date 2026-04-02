@@ -2,6 +2,14 @@
 
 ## Management01 Setup
 
+### Network Overview
+* IP Address: **10.0.5.10**
+* Subnetmask: **255.255.255.0**
+* Default Gateway: **10.0.5.2**
+* Preferred DNS Server: **10.0.5.5**
+* Alternate DNS Server: **10.0.5.6**
+* Domain: **divide.local**
+
 ### Network Setup
 
 Go to the Network and Sharing Center Application
