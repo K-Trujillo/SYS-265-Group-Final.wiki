@@ -79,4 +79,10 @@ Blurb about the Final Project deliverables
 [[Final Project]]
 
 ## Network Diagram
-Pretty picture! Waow!
+### Milestone 1
+
+<img width="561" height="269" alt="milestone1_netdiag" src="https://github.com/user-attachments/assets/8439d134-5d6f-4346-8dd3-061ddca60d97" />
+
+### Milestone 2
+
+### Milestone 3
