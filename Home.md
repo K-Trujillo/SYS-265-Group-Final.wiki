@@ -82,9 +82,9 @@ Blurb about the Final Project deliverables
 Created using [Plantuml](https://plantuml.com/) & [nwdiag formatting](https://plantuml.com/nwdiag).
 
 ### Milestone 1
-<img width="561" height="269" alt="milestone1_netdiag" src="https://github.com/user-attachments/assets/8439d134-5d6f-4346-8dd3-061ddca60d97" />
+<img width="1276" height="531" alt="milestone1_netdiag" src="https://github.com/user-attachments/assets/07ab2640-1706-4c9c-ac17-2d1d2bd46709" />
 
-<img width="313" height="306" alt="milestone1_netdiag_code" src="https://github.com/user-attachments/assets/3a2b4ed4-d88e-4f80-8e0f-9b980ad98b90" />
+<img width="725" height="358" alt="milestone1_netdiag_code" src="https://github.com/user-attachments/assets/1a8793c7-9d5a-42ba-90a5-62cb2bd9608e" />
 
 ### Milestone 2
 
