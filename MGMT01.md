@@ -124,6 +124,9 @@ Go to **Reverse Lookup Zones**
 
 <img width="760" height="302" alt="image" src="https://github.com/user-attachments/assets/f9b68f24-0721-466b-8b7d-c2790b917b35" />
 
+<img width="770" height="584" alt="image" src="https://github.com/user-attachments/assets/dc01df8e-2fcc-4625-9dbf-5ab06d4cd427" />
+
+
 
 
 
