@@ -1,19 +1,20 @@
-
+# Milestone 2
 
 ## DHCP02 Network
 
 * Hostname: **dhcp02-divide**
 * IP: **10.0.5.106/24**
 * Default Gateway: **10.0.5.2**
-* DNS: 
+* DNS: **10.0.5.5, 10.0.5.6**
+* Domain: **divide.local**
 
-## Network Setup
+### Network Setup
 
 <img width="398" height="23" alt="image" src="https://github.com/user-attachments/assets/df62d606-4447-4392-914a-8749a3eccea3" />
 
 **Boot up the VM**
 
-## Hostname
+### Hostname
 
 **Change the hostname**
 
@@ -29,7 +30,7 @@
 
 `sudo reboot`
 
-## Sudo User
+### Sudo User
 
 `sudo adduser divide-dhcp2`
 
@@ -43,7 +44,7 @@
 
 <img width="445" height="84" alt="image" src="https://github.com/user-attachments/assets/1711c90d-01bc-422a-98a5-148eb1ae80df" />
 
-## Netplan Setup
+### Netplan Setup
 
 `sudo nano /etc/netplan/50-cloud-init.yaml.`
 
@@ -59,7 +60,7 @@
 
 <img width="543" height="46" alt="image" src="https://github.com/user-attachments/assets/cdb84fca-aaa1-473b-8f59-617f3c2a2fa1" />
 
-## Deployer User
+### Deployer User
 
 `sudo useradd deployer`
 
@@ -69,7 +70,7 @@
 
 <img width="441" height="88" alt="image" src="https://github.com/user-attachments/assets/6d05926f-7f74-40f8-a636-b3bb10a201d8" />
 
-## Update Netplan
+### Update Netplan
 
 `sudo nano /etc/netplan/50-cloud-init.yaml.`
 
@@ -79,7 +80,7 @@
 
 `sudo netplan apply`
 
-## Deployer resolv.conf Setup
+### Deployer resolv.conf Setup
 
 **Go to deployer: **
 
