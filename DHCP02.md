@@ -69,6 +69,40 @@
 
 <img width="441" height="88" alt="image" src="https://github.com/user-attachments/assets/6d05926f-7f74-40f8-a636-b3bb10a201d8" />
 
+## Update Netplan
+
+`sudo nano /etc/netplan/50-cloud-init.yaml.`
+
+<img width="711" height="236" alt="image" src="https://github.com/user-attachments/assets/8c0c49c0-df2d-41b7-9697-411f05a531ed" />
+
+**(PUT THE COMMA BETWEEN THE 10.0.5.5, 10.0.5.6 FORGOT TO ADD THAT IN)**
+
+`sudo netplan apply`
+
+## Deployer resolv.conf Setup
+
+**Go to deployer: **
+
+`su - deployer`
+
+`sudo vi /etc/resolv.conf`
+
+<img width="324" height="15" alt="image" src="https://github.com/user-attachments/assets/47adf363-375a-4461-8d56-0430a9589264" />
+
+**Put this in at the bottom**
+
+<img width="537" height="285" alt="image" src="https://github.com/user-attachments/assets/306c8a2c-9e7b-44ee-a852-1a6f2a735e88" />
+
+
+
+
+
+
+
+
+
+
+
 
 
 
