@@ -42,15 +42,15 @@ It works!
 
 ## Now we are going to set up ansible on MGMT02
 
-sudo apt update
-sudo apt install ansible -y
+1. sudo apt update
+2. sudo apt install ansible -y
 
 Then I checked the version
 
-ansible --version
+3. ansible --version
 
-sudo mkdir -p /etc/ansible
-sudo nano /etc/ansible/hosts
+4. sudo mkdir -p /etc/ansible
+5. sudo nano /etc/ansible/hosts
 
 (This is what is in the file)
 
