@@ -1,0 +1,57 @@
+
+
+## DHCP02 Network
+
+Hostname: **dhcp02-divide**
+IP: **10.0.5.106**
+
+## Network Setup
+
+<img width="398" height="23" alt="image" src="https://github.com/user-attachments/assets/df62d606-4447-4392-914a-8749a3eccea3" />
+
+**Boot up the VM**
+
+## Hostname
+
+**Change the hostname**
+
+`sudo hostnamectl set-hostname dhcp02-divide`
+
+`sudo nano /etc/hosts`
+
+<img width="563" height="125" alt="image" src="https://github.com/user-attachments/assets/8ffc6056-d068-4b56-82ef-07d3482028f1" />
+
+`hostnamectl`
+
+<img width="401" height="199" alt="image" src="https://github.com/user-attachments/assets/4b9c45d9-4d60-4744-bf5a-916d4081c795" />
+
+`sudo reboot`
+
+## Sudo User
+
+`sudo adduser divide-dhcp2`
+
+<img width="329" height="17" alt="image" src="https://github.com/user-attachments/assets/7e807289-708c-4014-94f6-94a524f11c86" />
+
+`sudo usermod -aG sudo divide-dhcp2`
+
+<img width="214" height="13" alt="image" src="https://github.com/user-attachments/assets/7a933a7a-36f3-4fcd-8d37-50992ba744ac" />
+
+`su - divide-dhcp2`
+
+<img width="445" height="84" alt="image" src="https://github.com/user-attachments/assets/1711c90d-01bc-422a-98a5-148eb1ae80df" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
