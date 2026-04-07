@@ -10,7 +10,7 @@
 
 ### Network Setup
 
-<img width="398" height="23" alt="image" src="https://github.com/user-attachments/assets/df62d606-4447-4392-914a-8749a3eccea3" />
+<img width="399" height="23" alt="image" src="https://github.com/user-attachments/assets/cb0e8a99-1685-41ec-88e0-8219af396832" />
 
 **Boot up the VM**
 
