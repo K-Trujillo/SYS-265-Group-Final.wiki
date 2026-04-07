@@ -76,7 +76,11 @@ sudo nano /etc/sudoers.d/divide
 
 **Add this:**
 
-<img width="567" height="47" alt="image" src="https://github.com/user-attachments/assets/d060fbc0-c6d8-4dce-a1bf-83eaaf057607" />
+<img width="574" height="75" alt="image" src="https://github.com/user-attachments/assets/c517d1c2-968a-4838-ad0d-f079097140d1" />
+
+`sudo cat /etc/sudoers.d/divide`
+
+<img width="365" height="52" alt="image" src="https://github.com/user-attachments/assets/08b5a2f2-80a5-4096-9286-ce7ed1b558e0" />
 
 
 
