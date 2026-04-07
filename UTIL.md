@@ -12,7 +12,10 @@ Hauskeeping:
 
 **Resolv Conf:**
 
+<img width="306" height="631" alt="systemd-resolved-conf" src="https://github.com/user-attachments/assets/7604b223-9c50-40c0-93b9-3f61df2c7acf" />
+
 <img width="529" height="305" alt="util-resolv" src="https://github.com/user-attachments/assets/b3fcf147-2ec1-42cf-a509-af7e043269c2" />
+
 
 **Hosts File:**
 
