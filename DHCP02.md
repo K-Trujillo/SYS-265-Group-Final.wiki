@@ -106,6 +106,111 @@ sudo nano /etc/sudoers.d/divide
 
 <img width="553" height="281" alt="image" src="https://github.com/user-attachments/assets/52151e7f-ee59-4bbb-9d6d-f2d148979fc1" />
 
+## Setting up Redundant DHCP
+
+Install the DHCP Server
+
+<img width="433" height="26" alt="image" src="https://github.com/user-attachments/assets/6f634871-0acf-4f26-9a02-566e22685f90" />
+
+`sudo nano /etc/dhcp/dhcpd.conf`
+
+<img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/b492902f-d616-47e6-bda9-b015608cbe2b" />
+
+`systemctl status isc-dhcp-server`
+
+<img width="702" height="153" alt="image" src="https://github.com/user-attachments/assets/84bf0a14-64aa-40e6-86e7-402edbe8fa81" />
+
+Go to WKS01
+
+**Control Panel**
+
+**Network Sharing Center**
+
+<img width="296" height="339" alt="image" src="https://github.com/user-attachments/assets/bb4bd653-00a0-4e41-b7c6-1acfda2e5c27" />
+
+**Go to Powershll and type:**
+
+`Get-NetAdapter`
+
+<img width="241" height="25" alt="image" src="https://github.com/user-attachments/assets/e5363a9f-4623-4fb4-9502-7a8e9bd7900a" />
+
+`Set-NetIPInterface -InterfaceAlias "Ethernet" -Dhcp Enabled`
+
+<img width="369" height="19" alt="image" src="https://github.com/user-attachments/assets/49d5312f-239d-4034-a6a1-e03de52ba9fd" />
+
+`Set-DnsClientServerAddress -InterfaceAlias "Ethernet" -ResetServerAddresses`
+
+<img width="472" height="17" alt="image" src="https://github.com/user-attachments/assets/78b8b18a-c440-4b18-98b4-e77fe0a96f55" />
+
+`ipconfig /release`
+
+<img width="274" height="17" alt="image" src="https://github.com/user-attachments/assets/71eef545-6e1f-442a-a976-6cf8e76dff8a" />
+
+`ipconfig /renew`
+
+<img width="256" height="21" alt="image" src="https://github.com/user-attachments/assets/c8a683a4-0a37-4678-9f21-2ca19b50405e" />
+
+`ipconfig /all`
+
+<img width="289" height="27" alt="image" src="https://github.com/user-attachments/assets/433858dc-bb96-4b52-832a-75bffbd76177" />
+
+**It Works!**
+
+<img width="666" height="501" alt="image" src="https://github.com/user-attachments/assets/1b0369aa-7e83-4d76-84bc-f2850b568d80" />
+
+## Testing Redundant DHCP
+
+**On DHCP02**
+
+`sudo systemctl stop isc-dhcp-server`
+
+<img width="426" height="24" alt="image" src="https://github.com/user-attachments/assets/b8d02615-ee98-450b-a457-20448d3b8157" />
+
+sudo systemctl stop isc-dhcp-server
+
+<img width="956" height="241" alt="image" src="https://github.com/user-attachments/assets/3d4a95e0-a49c-45da-b514-7352b81eb80e" />
+
+**On DHCP01**
+
+`sudo systemctl restart isc-dhcp-server`
+
+`sudo systemctl enable isc-dhcp-server`
+
+<img width="735" height="342" alt="image" src="https://github.com/user-attachments/assets/b47dc4cb-9f00-4f61-808b-a010b607bce2" />
+
+**On WK2**
+
+`ipconfig /release`
+
+`ipconfig /renew`
+
+<img width="330" height="330" alt="image" src="https://github.com/user-attachments/assets/26a2e3e0-cf72-4975-bd68-6c083f434868" />
+
+`ipconfig /all`
+
+<img width="330" height="330" alt="image" src="https://github.com/user-attachments/assets/f0fddc11-3c91-4f93-91da-25eb2698cbea" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
