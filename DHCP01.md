@@ -48,6 +48,7 @@ Configurations from SEC-350 that'll come in handy (NOTE: WE NEED TO DO THESE THR
 <img width="735" height="342" alt="dhcp-up" src="https://github.com/user-attachments/assets/7d52b485-b771-488d-ac81-164ec94aaec2" />
 
 **Workstation 02 on DHCP01:**
+- Turn DHCP on; remove from manual/static IP to DHCP
 
 <img width="445" height="333" alt="ws02-ip" src="https://github.com/user-attachments/assets/428424d5-ae8a-4ccd-9e74-ab614c83b39e" />
 
