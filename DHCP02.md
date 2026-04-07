@@ -2,8 +2,10 @@
 
 ## DHCP02 Network
 
-Hostname: **dhcp02-divide**
-IP: **10.0.5.106**
+* Hostname: **dhcp02-divide**
+* IP: **10.0.5.106/24**
+* Default Gateway: **10.0.5.2**
+* DNS: 
 
 ## Network Setup
 
@@ -51,11 +53,26 @@ IP: **10.0.5.106**
 
 <img width="614" height="181" alt="image" src="https://github.com/user-attachments/assets/bd6dbb33-dcac-4429-8dda-e0c6dda5fbdd" />
 
-Go back to:
+**Go back to:**
 
 `sudo nano /etc/hosts`
 
 <img width="543" height="46" alt="image" src="https://github.com/user-attachments/assets/cdb84fca-aaa1-473b-8f59-617f3c2a2fa1" />
+
+## Deployer User
+
+`sudo useradd deployer`
+
+`sudo usermod -aG sudo deployer`
+
+`su - deployer`
+
+<img width="441" height="88" alt="image" src="https://github.com/user-attachments/assets/6d05926f-7f74-40f8-a636-b3bb10a201d8" />
+
+
+
+
+
 
 
 
