@@ -30,3 +30,31 @@ network:
           via: 10.0.5.2
 
 ```
+
+* Changed the hostname
+* Switched to MGMT01 and added MGMT02 to A/PTR records
+
+Testing Pinging for connectivity
+
+<img width="506" height="159" alt="saveds" src="https://github.com/user-attachments/assets/40a21464-bdba-4cae-924d-225c7ee52a97" />
+
+It works!
+
+## Now we are going to set up ansible on MGMT02
+
+sudo apt update
+sudo apt install ansible -y
+
+Then I checked the version
+
+ansible --version
+
+sudo mkdir -p /etc/ansible
+sudo nano /etc/ansible/hosts
+
+(This is what is in the file)
+
+[dhcp_servers]
+dhcp01-divide ansible_host=10.0.5.105 ansible_user=champuser
+dhcp02-divide ansible_host=10.0.5.106 ansible_user=champuser
+
