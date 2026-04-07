@@ -70,6 +70,16 @@
 
 <img width="441" height="88" alt="image" src="https://github.com/user-attachments/assets/6d05926f-7f74-40f8-a636-b3bb10a201d8" />
 
+sudo nano /etc/sudoers.d/divide
+
+<img width="395" height="16" alt="image" src="https://github.com/user-attachments/assets/ce36a61c-2212-4319-a260-44ea08e9e500" />
+
+**Add this:**
+
+<img width="567" height="47" alt="image" src="https://github.com/user-attachments/assets/d060fbc0-c6d8-4dce-a1bf-83eaaf057607" />
+
+
+
 ### Update Netplan
 
 `sudo nano /etc/netplan/50-cloud-init.yaml.`
