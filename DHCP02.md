@@ -120,7 +120,7 @@ Install the DHCP Server
 
 <img width="702" height="153" alt="image" src="https://github.com/user-attachments/assets/84bf0a14-64aa-40e6-86e7-402edbe8fa81" />
 
-Go to WKS01
+**Go to WKS01**
 
 **Control Panel**
 
