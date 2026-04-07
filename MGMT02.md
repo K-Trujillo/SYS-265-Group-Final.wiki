@@ -58,6 +58,16 @@ Then I checked the version
 dhcp01-divide ansible_host=10.0.5.105 
 dhcp02-divide ansible_host=10.0.5.106 
 ```
+6. sudo nano test-playbook.yml
+```
+---
+- name: Test playbook
+  hosts: dhcp_servers
+  tasks:
+    - name: Ping all nodes
+      ansible.bulitin.ping:
+```
+
 ### ### TEST!
 
 Before you set up the playbook make sure you can ping & SSH into both DCHP's 1&2
@@ -72,5 +82,4 @@ On MGMT02 Run:
 
 If this is a success then continue, otherwise troubleshoot
 
-<img width="947" height="275" alt="savers" src="https://github.com/user-attachments/assets/a105cb12-2bf1-4af4-a389-2b3bcc10279f" />
 <img width="947" height="275" alt="savers" src="https://github.com/user-attachments/assets/a105cb12-2bf1-4af4-a389-2b3bcc10279f" />
