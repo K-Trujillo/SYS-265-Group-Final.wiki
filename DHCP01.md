@@ -47,3 +47,13 @@ Configurations from SEC-350 that'll come in handy (NOTE: WE NEED TO DO THESE THR
 
 <img width="735" height="342" alt="dhcp-up" src="https://github.com/user-attachments/assets/7d52b485-b771-488d-ac81-164ec94aaec2" />
 
+**Workstation 02 on DHCP01:**
+
+<img width="445" height="333" alt="ws02-ip" src="https://github.com/user-attachments/assets/428424d5-ae8a-4ccd-9e74-ab614c83b39e" />
+
+<img width="514" height="384" alt="ws02-dhcp" src="https://github.com/user-attachments/assets/ab28d78f-f953-4f3c-8bdc-38750930505b" />
+
+
+**DHCP02 - Status: SLAIN:**
+
+<img width="1014" height="312" alt="where-were-you-when-dhcp02-kill" src="https://github.com/user-attachments/assets/193d2175-4060-49f4-9afc-2582757ebcae" />
