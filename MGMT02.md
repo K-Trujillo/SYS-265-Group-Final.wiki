@@ -55,6 +55,6 @@ sudo nano /etc/ansible/hosts
 (This is what is in the file)
 
 [dhcp_servers]
-dhcp01-divide ansible_host=10.0.5.105 ansible_user=champuser
-dhcp02-divide ansible_host=10.0.5.106 ansible_user=champuser
+dhcp01-divide ansible_host=10.0.5.105 
+dhcp02-divide ansible_host=10.0.5.106 
 
