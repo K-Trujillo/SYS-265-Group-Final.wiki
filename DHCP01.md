@@ -37,12 +37,12 @@ Configurations from SEC-350 that'll come in handy (NOTE: WE NEED TO DO THESE THR
    - DHCP02: 10.0.5.126 - 10.0.5.150
 - Routers should be 10.0.5.2
 
-**DHCPD Conf**
+**DHCPD Conf:**
 
 <img width="365" height="140" alt="dhcpd-conf" src="https://github.com/user-attachments/assets/f81d8bbe-dbeb-4e58-855d-d3610eed1238" />
 
 
-**DHCP Up**
+**DHCP01 Up:**
 
 <img width="735" height="342" alt="dhcp-up" src="https://github.com/user-attachments/assets/7d52b485-b771-488d-ac81-164ec94aaec2" />
 
