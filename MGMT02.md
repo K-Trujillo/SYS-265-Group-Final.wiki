@@ -58,3 +58,19 @@ Then I checked the version
 dhcp01-divide ansible_host=10.0.5.105 
 dhcp02-divide ansible_host=10.0.5.106 
 ```
+### ### TEST!
+
+Before you set up the playbook make sure you can ping & SSH into both DCHP's 1&2
+
+On MGMT02 Run:
+
+1. ssh-keygen -t ed25519 -C "ansible"
+2. Above for set 1 leave any thing it asks BLANK
+3. check is worked with (ls `/.ssh/)
+4. run (ssh-copy-id champuser@10.0.5.105 and then do it for 106 as well)
+5. Run the playbook!
+
+If this is a success then continue, otherwise troubleshoot
+
+<img width="947" height="275" alt="savers" src="https://github.com/user-attachments/assets/a105cb12-2bf1-4af4-a389-2b3bcc10279f" />
+<img width="947" height="275" alt="savers" src="https://github.com/user-attachments/assets/a105cb12-2bf1-4af4-a389-2b3bcc10279f" />
