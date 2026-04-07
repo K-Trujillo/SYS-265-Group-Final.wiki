@@ -10,6 +10,7 @@ Things that were done to this VM:
 
 Incase the image has issues loading:
 
+```
 network:
   version: 2
   renderer: networkd
@@ -28,3 +29,4 @@ network:
         - to: default
           via: 10.0.5.2
 
+```
