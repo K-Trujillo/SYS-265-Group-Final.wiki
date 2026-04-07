@@ -82,13 +82,11 @@ sudo nano /etc/sudoers.d/divide
 
 <img width="365" height="52" alt="image" src="https://github.com/user-attachments/assets/08b5a2f2-80a5-4096-9286-ce7ed1b558e0" />
 
-
-
 ### Update Netplan
 
 `sudo nano /etc/netplan/50-cloud-init.yaml.`
 
-<img width="711" height="236" alt="image" src="https://github.com/user-attachments/assets/8c0c49c0-df2d-41b7-9697-411f05a531ed" />
+<img width="576" height="273" alt="image" src="https://github.com/user-attachments/assets/79b977da-1d0e-4bcc-8557-622a40824888" />
 
 **(PUT THE COMMA BETWEEN THE 10.0.5.5, 10.0.5.6 FORGOT TO ADD THAT IN)**
 
