@@ -29,5 +29,8 @@ Configurations from SEC-350 that'll come in handy (NOTE: WE NEED TO DO THESE THR
 - `sudo dhcpd -t -cf /etc/dhcp/dhcpd.conf`: Checks for config syntax errors
 - `sudo systemctl restart isc-dhcp-server`
 - `sudo systemctl enable isc-dhcp-server`
+- Domain name should be `divide.local`
+- IP should be between 10.0.5.100 and 10.0.5.150
+- Routers should be 10.0.5.2
 
 <img width="307" height="635" alt="sec350-dhcp-conf" src="https://github.com/user-attachments/assets/bbbd3d7a-3f37-40ba-b72c-9ae8a14c71ba" />
