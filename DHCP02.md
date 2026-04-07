@@ -41,6 +41,23 @@ IP: **10.0.5.106**
 
 <img width="445" height="84" alt="image" src="https://github.com/user-attachments/assets/1711c90d-01bc-422a-98a5-148eb1ae80df" />
 
+## Netplan Setup
+
+`sudo nano /etc/netplan/50-cloud-init.yaml.`
+
+<img width="643" height="205" alt="image" src="https://github.com/user-attachments/assets/451c39d7-f2ea-4403-be7e-4eb5644a0df2" />
+
+`sudo netplan apply`
+
+<img width="614" height="181" alt="image" src="https://github.com/user-attachments/assets/bd6dbb33-dcac-4429-8dda-e0c6dda5fbdd" />
+
+Go back to:
+
+`sudo nano /etc/hosts`
+
+<img width="543" height="46" alt="image" src="https://github.com/user-attachments/assets/cdb84fca-aaa1-473b-8f59-617f3c2a2fa1" />
+
+
 
 
 
