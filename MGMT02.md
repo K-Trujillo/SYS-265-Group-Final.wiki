@@ -6,7 +6,7 @@ Things that were done to this VM:
 
 * Created a new user & gave it administrator privilages
 * Set up the netplan which is here below
-<img width="299" height="408" alt="saved" src="https://github.com/user-attachments/assets/8dab84bb-a0b1-4542-9a60-bcee49ebb141" />
+<img width="364" height="439" alt="sss" src="https://github.com/user-attachments/assets/a853f2e9-8c1f-4580-8b0d-35d4783dbc09" />
 
 Incase the image has issues loading:
 
