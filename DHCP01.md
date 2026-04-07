@@ -24,6 +24,7 @@ For hostname
 <img width="417" height="73" alt="sudoers-file" src="https://github.com/user-attachments/assets/33e7fd54-262f-43f2-ac92-1a1bbdd3e9a1" />
 
 ***
+### Installing & Configuring DHCP
 
 Configurations from SEC-350 that'll come in handy (NOTE: WE NEED TO DO THESE THROUGH ANSIBLE!)
 - `sudo apt update`
