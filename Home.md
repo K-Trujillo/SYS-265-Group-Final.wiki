@@ -88,4 +88,9 @@ Created using [Plantuml](https://plantuml.com/) & [nwdiag formatting](https://pl
 
 ### Milestone 2
 
+<img width="2108" height="531" alt="milestone2-net-dia" src="https://github.com/user-attachments/assets/84702a7b-797d-4824-92c6-efa789b36a52" />
+
+<img width="703" height="465" alt="image" src="https://github.com/user-attachments/assets/0f040d66-ead0-4c1a-a306-3fa03ae13753" />
+
+
 ### Milestone 3
