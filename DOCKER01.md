@@ -9,8 +9,8 @@
 
 ## Hostname & Users
 
-Hostname: **docker01-divide**
-Users: **champuser, divide**
+* Hostname: **docker01-divide**
+* Users: **champuser, divide**
 
 
 ### Docker Setup  
@@ -108,6 +108,235 @@ Boot up Docker
 **Success 🥳**
 
 <img width="397" height="273" alt="image" src="https://github.com/user-attachments/assets/d31624e1-0f17-404f-9400-2deff196fb1e" />
+
+**SSH Test from mgmt01-divide to docker01-divide**
+
+<img width="720" height="601" alt="image" src="https://github.com/user-attachments/assets/0d84dc68-dd43-4ac7-b945-13552bf03f5e" />
+
+### Installing Docker on Docker01
+
+* `sudo apt update`
+* `sudo apt install ca-certificates curl gnupg`
+* `sudo install -m 0755 -d /etc/apt/keyrings`
+* `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg`
+* `sudo chmod a+r /etc/apt/keyrings/docker.gpg`
+* `sudo apt update`
+* `apt-cache policy docker-ce`
+* `sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+
+**Right here, this had failed, so I needed to fix this: **
+
+Run these commands:
+
+**Clean up broken Docker setup**
+
+* `sudo rm -f /etc/apt/sources.list.d/docker.list`
+* `sudo rm -f /etc/apt/keyrings/docker.gpg`
+
+**Recreate keyring folder**
+
+* `sudo install -m 0755 -d /etc/apt/keyrings`
+
+**Add Docker GPG key (IMPORTANT)**
+
+* `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg`
+
+Then:
+
+* `sudo chmod a+r /etc/apt/keyrings/docker.gpg`
+
+**Add Docker repository (THIS is what you were missing)**
+
+* `echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo $VERSION_CODENAME) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null`
+
+**Update package list**
+
+* `sudo apt update`
+
+**Install Docker**
+
+* `sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+
+**Successful Fix 😄**
+
+**Check Docker Status**
+
+* `sudo systemctl status docker`
+
+<img width="959" height="284" alt="image" src="https://github.com/user-attachments/assets/0e4095ec-fbc1-4486-b2c4-c488c3ea6929" />
+
+**Sudo Docker Version **
+
+<img width="392" height="350" alt="image" src="https://github.com/user-attachments/assets/c6ef4182-37ee-422e-89a3-4ebb564b545b" />
+
+**Let's run a Hello-World check from Docker**
+
+`sudo docker run hello-world`
+
+<img width="565" height="361" alt="image" src="https://github.com/user-attachments/assets/bf11374d-c964-4214-8dbb-e62160603523" />
+
+### Installing Docker Compose
+
+**The following command downloads the release and saves the executable to /usr/local/bin/docker-compose, making it globally accessible:**
+
+`sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+
+**Set executable permissions for the docker-compose command:**
+
+`sudo chmod +x /usr/local/bin/docker-compose`
+
+**Verify the installation:**
+
+`docker-compose --version`
+
+**Outputs:**
+
+<img width="960" height="154" alt="image" src="https://github.com/user-attachments/assets/52d878ce-7fe5-4113-a2e0-870f47e6f51a" />
+
+Testing Archlinux with a Hello Message
+
+`docker run --rm archlinux:latest /bin/echo "HELLO SYS265 SNOWY DAYS"`
+
+<img width="960" height="280" alt="image" src="https://github.com/user-attachments/assets/2561fae4-83fe-4a50-855d-bee0ec6b2592" />
+
+**At first, the command didn't work until we put sudo in front of it, so we will need to put our user into the Docker group with this command**
+
+**Type this:**
+
+* `sudo usermod -aG docker $USER`
+* `newgrp docker`
+* `docker run --rm archlinux:latest echo "HELLO SYS265 SNOW DAYS"`
+
+**It Worked 👍**
+
+<img width="569" height="74" alt="image" src="https://github.com/user-attachments/assets/ae38d504-6ad5-4127-86ca-f4bae5db106c" />
+
+**List the Docker images**
+
+<img width="962" height="80" alt="image" src="https://github.com/user-attachments/assets/de111daf-1378-4f20-b45c-6a549d4741b5" />
+
+###Docker Arch Linux Container 
+
+**Print out the current version of Ubuntu on docker01**
+
+`cat /etc/lsb-release `
+
+**Print out the current version of docker01's linux kernel**
+
+`echo "Current Kernal is: $(uname -a)" `
+
+**Invoke a container of the stored Ubuntu image as well as an interactive bash command prompt.**
+
+**Print out the kernel being used by the Ubuntu container.**
+
+`sudo docker run -it archlinux /bin/uname -a`
+
+**All of this looks like:**
+
+<img width="937" height="166" alt="image" src="https://github.com/user-attachments/assets/69f100af-d60c-40cb-aa0a-0630d73b2c39" />
+
+### Docker Web Application
+
+**The following command will pull down the image, application and dependencies associated with a simple python web application.**
+
+`sudo docker run -d -P docker/getting-started`
+
+<img width="562" height="194" alt="image" src="https://github.com/user-attachments/assets/9b2b5879-af67-4064-8796-aabb98399815" />
+
+### Docker Networking
+
+`sudo docker ps`
+
+**We will call this PortX and it Looks like:**
+
+<img width="957" height="49" alt="image" src="https://github.com/user-attachments/assets/790f935d-97f5-40b4-8e72-1777ea936a7c" />
+
+Docker has configured packet forwarding on the host operating system. Any traffic sent to the specified host port (PortX/tcp) is forwarded to the containerized application listening on port 80/tcp. You must allow the dynamically assigned host port, 32768/tcp in this case as shown in `docker ps`, through firewalld to ensure external access.
+
+###  Allow Port 32768
+
+**So, back on DOCKER01 VM, execute the following commands:**
+
+`sudo ufw allow 32768/tcp`
+
+**Check UFW Status**
+
+`sudo ufw status`
+
+**Enable UFW (if not already enabled)**
+
+`sudo ufw enable`
+
+**Check if Port is Allowed**
+
+`sudo ufw status | grep 32768`
+
+**Looks like:**
+
+<img width="345" height="169" alt="image" src="https://github.com/user-attachments/assets/6d2df6b9-cce7-49d2-bc7c-d702df27f6f6" />
+
+**Differences between firewalld and ufw:**
+
+<img width="550" height="676" alt="image" src="https://github.com/user-attachments/assets/a93f8a80-4e1e-4f4c-b5ff-b4a6d5e61c73" />
+
+**Go to MGMT01**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
 
 
 
