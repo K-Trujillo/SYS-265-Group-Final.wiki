@@ -12,7 +12,6 @@
 * Hostname: **docker01-divide**
 * Users: **champuser, divide**
 
-
 ### Docker Setup  
 
 Set to Lan Network
@@ -280,6 +279,22 @@ Docker has configured packet forwarding on the host operating system. Any traffi
 <img width="550" height="676" alt="image" src="https://github.com/user-attachments/assets/a93f8a80-4e1e-4f4c-b5ff-b4a6d5e61c73" />
 
 **Go to MGMT01**
+
+**This shows a browsing session between mgmt01 and docker01 on the port shown in the docker ps**
+
+<img width="956" height="813" alt="image" src="https://github.com/user-attachments/assets/1dd486a0-cc1f-475a-98c5-d99050368550" />
+
+**stop the testapp and ssh back to docker01 via mgmt01:**
+
+* `sudo docker ps`
+* `sudo docker stop jovial_cori`
+* `sudo docker ps`
+
+<img width="732" height="229" alt="image" src="https://github.com/user-attachments/assets/faba39f4-2b48-44ff-bf02-cba3a508f17c" />
+
+
+
+
 
 
 
