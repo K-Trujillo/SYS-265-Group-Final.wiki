@@ -292,6 +292,144 @@ Docker has configured packet forwarding on the host operating system. Any traffi
 
 <img width="732" height="229" alt="image" src="https://github.com/user-attachments/assets/faba39f4-2b48-44ff-bf02-cba3a508f17c" />
 
+### Docker Web Stack Setup
+
+**STEP 1 — SSH into your Docker VM**
+
+`ssh divide@10.0.5.12`
+
+**STEP 2 — Create your project folder**
+
+* `mkdir web-stack`
+* `cd web-stack`
+
+<img width="290" height="78" alt="image" src="https://github.com/user-attachments/assets/8876d134-13f8-42f8-9b97-3cc7a5ef3ecd" />
+
+**STEP 3 — Create the docker-compose file**
+
+`nano docker-compose.yml`
+
+**Put this into the yml file**
+
+<img width="736" height="240" alt="image" src="https://github.com/user-attachments/assets/1d1d196f-f395-44d3-a8a6-0456bf03e4ef" />
+
+**STEP 5 — Save the file**
+
+* **CTRL + X**
+* **Press Y**
+* **Press ENTER**
+
+**STEP 6 — Run your containers**
+
+`docker compose up -d`
+
+<img width="947" height="92" alt="image" src="https://github.com/user-attachments/assets/746a2722-04c4-4e1b-b502-adb539bccc3c" />
+
+**This will:**
+* Download nginx + apache
+* Start both containers
+
+<img width="949" height="85" alt="image" src="https://github.com/user-attachments/assets/49498cce-45f0-4d49-ab9c-c09fdf359d34" />
+
+**STEP 7 — Verify they’re running**
+
+`docker ps`
+
+<img width="875" height="80" alt="image" src="https://github.com/user-attachments/assets/b86375d2-bb01-4ded-beed-3a2357e513e3" />
+
+**STEP 9 — Show it in Portainer**
+
+**Go to:**
+
+* **http://10.0.5.12:9000**
+
+* Click Containers
+* You’ll see both running
+
+**(Had to run a command to get the Portainer, my bad.)**
+
+**Step 9.1 - Portainer Fix **
+
+`docker run -d -p 9000:9000 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:latest`
+
+<img width="945" height="205" alt="image" src="https://github.com/user-attachments/assets/46a9258b-e891-4676-a86f-f8a1e04fdbff" />
+
+**Run:**
+
+`docker ps`
+
+<img width="944" height="154" alt="image" src="https://github.com/user-attachments/assets/c2c793f1-4f69-473d-a642-26b92cff1115" />
+
+**Now go to:**
+
+* **http://10.0.5.12:9000**
+
+<img width="959" height="568" alt="image" src="https://github.com/user-attachments/assets/b3ce18cd-a9d3-4d1c-90a6-c08074c8e13d" />
+
+**Step 10 - Create Login**
+
+* User: **Admin**
+* Password: **DivideProject123**
+
+**Then click:**
+* Create user
+
+**Step 11 - Choose Environment**
+
+<img width="714" height="434" alt="image" src="https://github.com/user-attachments/assets/06a4d55b-97cf-4886-a358-03775e4a6896" />
+
+Then do this 
+
+<img width="503" height="452" alt="image" src="https://github.com/user-attachments/assets/2ffe1738-efd7-4db5-b59f-020cd16dbbda" />
+
+**Go to the Home Page**
+
+Click:
+* **docker01-divide**
+
+Then click its banner:
+
+<img width="956" height="460" alt="image" src="https://github.com/user-attachments/assets/f1651f09-2bd7-4734-9141-97b67805013b" />
+
+**Go to Stack:**
+
+<img width="372" height="50" alt="image" src="https://github.com/user-attachments/assets/688e1602-1b92-4b15-80d5-5620ff3473ad" />
+
+Click:
+* **Webstack**
+
+<img width="757" height="53" alt="image" src="https://github.com/user-attachments/assets/af71d5e8-9845-46a9-95f7-b974bc3b759a" />
+
+**Now you can see your running containers**
+
+<img width="760" height="161" alt="image" src="https://github.com/user-attachments/assets/cb9eed53-6899-4a85-9748-d236e1d7f5e2" />
+
+### What Our Portainer Does
+
+**Here we deployed two containers, NGINX and Apache, using Docker Compose on a single VM. I can manage them through Portainer, and both services are accessible through different ports.**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
