@@ -83,3 +83,39 @@ On MGMT02 Run:
 If this is a success then continue, otherwise troubleshoot
 
 <img width="947" height="275" alt="savers" src="https://github.com/user-attachments/assets/a105cb12-2bf1-4af4-a389-2b3bcc10279f" />
+
+## Update
+
+This is one of the deliverables: 
+
+3. Ansible Interactive
+MGMT2 will be an Ansible controller system that can control your entire domain, with the exception of Windows workstations and the firewall. You should be able to run interactive commands against all these systems.
+
+So I worked on this! (Seb)
+
+After setting up util and docker which are the only other two linux VMs, I made sure I was able to ping them from mgmt02.
+
+Once this is successful you can begin on working towards adding them to the playbook.
+
+The first thing I did was copy the ssh id so that the command ran for champuser on all systems:
+
+<img width="974" height="669" alt="ss2" src="https://github.com/user-attachments/assets/b80fb84d-6b0d-4248-ab6e-9f9c1f41c830" />
+
+Then I just added a section ansible hosts to mention all linux VMs with their host names and user:
+
+<img width="529" height="246" alt="ss3" src="https://github.com/user-attachments/assets/c767504c-7502-4039-83c5-1812483ed733" />
+
+Then I went to the playbook and changed it from dhcp_servers to linux. This is the before below
+
+<img width="352" height="229" alt="ss4" src="https://github.com/user-attachments/assets/483cc348-d11c-4202-b743-43efbd7a27ed" />
+
+This is the after
+
+<img width="339" height="208" alt="ss5" src="https://github.com/user-attachments/assets/748ed951-ba86-4026-a9c0-96c9c5e1cde5" />
+
+After this I ran the playbook and it was successful!
+
+<img width="963" height="490" alt="ss6" src="https://github.com/user-attachments/assets/4f517f1b-eb19-440c-ab8a-5f0262966618" />
+
+
+
