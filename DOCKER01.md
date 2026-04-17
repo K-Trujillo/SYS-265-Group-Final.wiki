@@ -114,13 +114,13 @@ Boot up Docker
 
 ### Installing Docker on Docker01
 
-* `sudo apt update`
-* `sudo apt install ca-certificates curl gnupg`
-* `sudo install -m 0755 -d /etc/apt/keyrings`
+* `sudo apt update.`
+* `sudo apt install ca-certificates curl gnupg.`
+* `sudo install -m 0755 -d /etc/apt/keyrings.`
 * `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg`
 * `sudo chmod a+r /etc/apt/keyrings/docker.gpg`
-* `sudo apt update`
-* `apt-cache policy docker-ce`
+* `sudo apt update.`
+* `apt-cache policy docker-ce.`
 * `sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
 
 **Right here, this had failed, so I needed to fix this: **
@@ -129,12 +129,12 @@ Run these commands:
 
 **Clean up broken Docker setup**
 
-* `sudo rm -f /etc/apt/sources.list.d/docker.list`
+* `sudo rm -f /etc/apt/sources.list.d/docker.list.`
 * `sudo rm -f /etc/apt/keyrings/docker.gpg`
 
 **Recreate keyring folder**
 
-* `sudo install -m 0755 -d /etc/apt/keyrings`
+* `sudo install -m 0755 -d /etc/apt/keyrings.`
 
 **Add Docker GPG key (IMPORTANT)**
 
@@ -150,7 +150,7 @@ Then:
 
 **Update package list**
 
-* `sudo apt update`
+* `sudo apt update.`
 
 **Install Docker**
 
@@ -160,17 +160,17 @@ Then:
 
 **Check Docker Status**
 
-* `sudo systemctl status docker`
+* `sudo systemctl status docker.`
 
 <img width="959" height="284" alt="image" src="https://github.com/user-attachments/assets/0e4095ec-fbc1-4486-b2c4-c488c3ea6929" />
 
-**Sudo Docker Version **
+**Sudo Docker Version**
 
 <img width="392" height="350" alt="image" src="https://github.com/user-attachments/assets/c6ef4182-37ee-422e-89a3-4ebb564b545b" />
 
 **Let's run a Hello-World check from Docker**
 
-`sudo docker run hello-world`
+`sudo docker run hello-world.`
 
 <img width="565" height="361" alt="image" src="https://github.com/user-attachments/assets/bf11374d-c964-4214-8dbb-e62160603523" />
 
@@ -214,7 +214,7 @@ Testing Archlinux with a Hello Message
 
 <img width="962" height="80" alt="image" src="https://github.com/user-attachments/assets/de111daf-1378-4f20-b45c-6a549d4741b5" />
 
-###Docker Arch Linux Container 
+### Docker Arch Linux Container 
 
 **Print out the current version of Ubuntu on docker01**
 
