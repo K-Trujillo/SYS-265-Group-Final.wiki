@@ -20,3 +20,13 @@ If you are running into issues trying to join the realm follow these steps:
    - .\sysprep.exe /oobe /generalize /reboot
 
 The system will reboot and you will need to re-enter the setup from above. However, there is no gain or glory without pain and sorrow.
+
+## MGMT01 & DFS
+* After configuring DFS01 & DFS02, install File Services Tools and File Server Resource Manager Tools in MGMT01 (Add Roles & Features wizard 🧙)
+* Afterwards, add both DFS01 & DFS02 to the list of servers in Server Manager.
+* Add File and Storage Services, File iSCSI, File Server and File Server Resource Manager for DFS01 & DFS02.
+- In DFS01 & DFS02, enter in the following command into Powershell. This command will allow File Sharing services for both machines
+   - ``netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes``
+- Go to Shares in Server Manager and add two new shares and give them names as well
+   - Keep note of the remote path for the share
+- For the share, in the permissions section during creation, go customized permissions and remove access for all machines and users. Then add in a specialized group that can only access the share.
