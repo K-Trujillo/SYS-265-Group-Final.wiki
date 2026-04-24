@@ -1,6 +1,6 @@
 # MGMT02
 
-IP: 10.0.5.200/24
+IP: 172.16.1.200/24
 
 Things that were done to this VM:
 
