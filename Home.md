@@ -92,5 +92,8 @@ Created using [Plantuml](https://plantuml.com/) & [nwdiag formatting](https://pl
 
 <img width="703" height="465" alt="image" src="https://github.com/user-attachments/assets/0f040d66-ead0-4c1a-a306-3fa03ae13753" />
 
-
 ### Milestone 3
+
+<img width="2902" height="635" alt="milestone3" src="https://github.com/user-attachments/assets/c6869afd-4319-437f-9d4b-cf34ddaea968" />
+
+<img width="740" height="569" alt="image" src="https://github.com/user-attachments/assets/5864d72f-f8a4-4482-901f-4483d1610582" />
