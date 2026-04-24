@@ -3,9 +3,9 @@
 ## DHCP02 Network
 
 * Hostname: **dhcp02-divide**
-* IP: **10.0.5.106/24**
-* Default Gateway: **10.0.5.2**
-* DNS: **10.0.5.5, 10.0.5.6**
+* IP: **172.16.1.11/24**
+* Default Gateway: **172.16.1.2**
+* DNS: **172.16.1.12, 172.16.1.13**
 * Domain: **divide.local**
 
 ### Network Setup
