@@ -3,11 +3,11 @@
 ## Management01 Setup
 
 ### Network Overview
-* IP Address: **10.0.5.10**
+* IP Address: **172.16.1.14**
 * Subnetmask: **255.255.255.0**
-* Default Gateway: **10.0.5.2**
-* Preferred DNS Server: **10.0.5.5**
-* Alternate DNS Server: **10.0.5.6**
+* Default Gateway: **172.16.1.2**
+* Preferred DNS Server: **172.16.1.12**
+* Alternate DNS Server: **172.16.1.13**
 * Domain: **divide.local**
 
 ### Network Setup
