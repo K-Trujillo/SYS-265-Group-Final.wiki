@@ -17,4 +17,4 @@ Quick Video proving:
    - RDP
 * Reference Updated Network Diagram
 * All Team Members present on their GitHub repo portions referencing their features listed above
-Video Link: https://drive.google.com/file/d/1l-DkF5KQuy7LGPssmn0q7TIezMLuyyIi/view?usp=sharing
+Video Link: https://youtu.be/zgHoYoU9Ue0
